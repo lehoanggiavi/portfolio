@@ -4,7 +4,8 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const roleProfiles = require("../role-profiles.js");
-const localCvChecks = { skip: !fs.existsSync(path.join(__dirname, "..", "templates", "cv_follow_jd")) };
+const cvSourceDir = path.join(__dirname, "..", "templates", "root");
+const localCvChecks = { skip: !fs.existsSync(cvSourceDir) };
 
 const expectedRoles = ["ai", "ds", "da", "de"];
 const expectedProjects = [
@@ -97,38 +98,39 @@ test("project descriptions cache defaults before applying saved language", () =>
 
 test("the AI CV features VNStock first and excludes Xóm Bank", localCvChecks, () => {
   const tex = fs.readFileSync(
-    path.join(__dirname, "..", "templates", "cv_follow_jd", "LeHoangGiaVi_CV_AI_Engineer.tex"),
+    path.join(cvSourceDir, "LeHoangGiaVi_CV_AI_Engineer.tex"),
     "utf8",
   );
   const vnstock = tex.indexOf("\\projectentry{VNSTOCK AI ANALYST}");
   const dagpt = tex.indexOf("\\projectentry{DAGPT}");
   const smartClass = tex.indexOf("\\projectentry{SMART CLASS");
-  const fraud = tex.indexOf("\\projectentry{CREDIT CARD FRAUD DETECTION}");
   assert.ok(vnstock >= 0, "Missing VNStock project");
-  assert.ok(vnstock < dagpt && dagpt < smartClass && smartClass < fraud);
+  assert.ok(vnstock < dagpt && dagpt < smartClass);
   assert.doesNotMatch(tex, /X[ÓÃ]M BANK/);
 });
 
 test("the DA CV leads with FMCG business insight and excludes fraud detection", localCvChecks, () => {
   const tex = fs.readFileSync(
-    path.join(__dirname, "..", "templates", "cv_follow_jd", "LeHoangGiaVi_CV_Data_Analyst.tex"),
+    path.join(cvSourceDir, "LeHoangGiaVi_CV_Data_Analyst.tex"),
     "utf8",
   );
   const fmcg = tex.indexOf("\\projectentry{FMCG MULTI-COUNTRY SALES ANALYTICS}");
-  const fnb = tex.indexOf("\\projectentry{F\\&B SUPPLY CHAIN PERFORMANCE DASHBOARD}");
+  const xomBank = tex.indexOf("\\projectentry{XÓM BANK");
 
-  assert.ok(fmcg >= 0 && fmcg < fnb, "FMCG must be the first DA project");
+  assert.ok(fmcg >= 0 && fmcg < xomBank, "FMCG must be the first DA project");
   assert.match(tex, /top 20\\% of SKUs generated 50\.04\\% of net sales/);
-  assert.match(tex, /Recommended prioritizing availability of high-value SKUs/);
+  assert.match(tex, /Prioritize availability of high-value SKUs/);
   assert.doesNotMatch(tex, /CREDIT CARD FRAUD DETECTION/);
   assert.doesNotMatch(tex, /DAGPT/);
   assert.match(tex, /INSURANCEOPS/);
   assert.match(tex, /13,846 insurance complaints/);
   assert.match(tex, /31\.42\\%/);
-  assert.match(tex, /1,697 customers had no observed transactions in the dataset/);
-  assert.match(tex, /holdout group/);
+  assert.match(tex, /1,697 customers had no observed transactions/);
+  assert.match(tex, /holdout test using first-transaction rate/);
   assert.doesNotMatch(tex, /InsuranceOps_Project_Report|Report PDF/);
-  assert.match(tex, /\\textbf\{\\href\{#4\}\{#1\}\}/);
+  Object.values(roleProfiles.da.projectLinks)
+    .filter(([url]) => !url.includes("F-B-Supply-Chain"))
+    .forEach(([url]) => assert.ok(tex.includes("\\cvlink{" + url + "}{Portfolio}"), url));
   assert.doesNotMatch(tex, /GitHub:|https:\/\/github\.com\/lehoanggiavi\/(?:Banking|F-B-Supply-Chain|FMCGMultiCountrySalesDataset)/);
 });
 
@@ -151,15 +153,14 @@ test("DA project titles link only to available deployed sites", () => {
 
 test("the Data Engineer CV leads with banking data and AWS pipeline evidence", localCvChecks, () => {
   const tex = fs.readFileSync(
-    path.join(__dirname, "..", "templates", "cv_follow_jd", "LeHoangGiaVi_CV_Data_Engineer.tex"),
+    path.join(cvSourceDir, "LeHoangGiaVi_CV_Data_Engineer.tex"),
     "utf8",
   );
   const xomBank = tex.indexOf("\\projectentry{XÓM BANK");
   const fmcg = tex.indexOf("\\projectentry{FMCG MULTI-COUNTRY SALES ANALYTICS}");
   const fnb = tex.indexOf("\\projectentry{F\\&B SUPPLY CHAIN PERFORMANCE DASHBOARD}");
-  const fraud = tex.indexOf("\\projectentry{CREDIT CARD FRAUD DETECTION}");
 
-  assert.ok(xomBank >= 0 && xomBank < fmcg && fmcg < fnb && fnb < fraud);
+  assert.ok(xomBank >= 0 && xomBank < fmcg && fmcg < fnb);
   assert.match(tex, /API Gateway, Lambda, Kinesis and SageMaker/);
   assert.match(tex, /Firehose-to-S3 prediction history/);
   assert.doesNotMatch(tex, /PL\/SQL|Spark|Hadoop|Kafka|Flink|Airflow|Talend|SSIS/);
@@ -198,23 +199,27 @@ test("the published page loads role data before its behavior and exposes all rol
   assert.doesNotMatch(script, /\$\$\('\[data-role\]'\)/);
 });
 
-test("each CV deep-links its Portfolio hyperlink to the matching role", localCvChecks, () => {
+test("each CV has three detailed projects and links to its portfolio", localCvChecks, () => {
   const templates = {
     ai: "LeHoangGiaVi_CV_AI_Engineer.tex",
     ds: "LeHoangGiaVi_CV_Data_Scientist.tex",
     da: "LeHoangGiaVi_CV_Data_Analyst.tex",
     de: "LeHoangGiaVi_CV_Data_Engineer.tex",
+    general: "LeHoangGiaVi_CV_Coding_Online_Teacher.tex",
   };
 
   Object.entries(templates).forEach(([role, file]) => {
-    const template = fs.readFileSync(
-      path.join(__dirname, "..", "templates", "cv_follow_jd", file),
-      "utf8",
-    );
-    assert.match(
-      template,
-      new RegExp(`https://lehoanggiavi\\.github\\.io/portfolio/\\?role=${role}`),
-    );
+    const template = fs.readFileSync(path.join(cvSourceDir, file), "utf8");
+    assert.match(template, /\\cvjobentry\{Nano Factory\}\{Mar 2026 -- Sep 2026\}/);
+    assert.match(template, /\\cvsection\{EDUCATION\}/);
+    assert.doesNotMatch(template, /CERTIFICATION|B1 Equivalent/);
+    const projects = [...template.matchAll(/^\\projectentry\{[\s\S]*?^\}/gm)];
+    assert.equal(projects.length, 3, file);
+    projects.forEach(([project]) => {
+      assert.equal((project.match(/^\s+\\cvitem\{\\textbf\{/gm) || []).length, 4, project);
+    });
+    const suffix = role === "general" ? "" : "?role=" + role;
+    assert.ok(template.includes("{https://lehoanggiavi.github.io/portfolio/" + suffix + "}{Portfolio}"));
   });
 });
 
