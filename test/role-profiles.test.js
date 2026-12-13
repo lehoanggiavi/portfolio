@@ -180,21 +180,21 @@ test("the published page loads role data before its behavior and exposes all rol
     assert.match(html, new RegExp(`data-project-id="${project}"`));
   });
   assert.equal((html.match(/data-project-id=/g) || []).length, 14);
-  assert.ok(fs.existsSync(path.join(__dirname, "..", "images/projects/giaongon-cover.png")));
+  assert.ok(fs.existsSync(path.join(__dirname, "..", "images/editorial/giaongon-cover.webp")));
   assert.match(
     html,
-    /<article aria-label="F&amp;B Supply Chain"[\s\S]*?src="images\/projects\/fnb-supply-chain-cover\.png"/,
+    /<article aria-label="F&amp;B Supply Chain"[\s\S]*?src="images\/editorial\/fnb-supply-chain-cover\.webp"/,
   );
-  const fnbCover = path.join(__dirname, "..", "images", "projects", "fnb-supply-chain-cover.png");
+  const fnbCover = path.join(__dirname, "..", "images", "editorial", "fnb-supply-chain-cover.webp");
   assert.ok(fs.existsSync(fnbCover), "Missing F&B Supply Chain project cover");
-  assert.ok(fs.statSync(fnbCover).size > 100_000, "F&B Supply Chain project cover is unexpectedly small");
+  assert.equal(fs.readFileSync(fnbCover).subarray(8, 12).toString(), "WEBP");
   assert.match(
     html,
-    /<article aria-label="FMCG Multi-Country Sales"[\s\S]*?src="images\/projects\/fmcg-multi-country-sales-cover\.png"/,
+    /<article aria-label="FMCG Multi-Country Sales"[\s\S]*?src="images\/editorial\/fmcg-multi-country-sales-cover\.webp"/,
   );
-  const fmcgCover = path.join(__dirname, "..", "images", "projects", "fmcg-multi-country-sales-cover.png");
+  const fmcgCover = path.join(__dirname, "..", "images", "editorial", "fmcg-multi-country-sales-cover.webp");
   assert.ok(fs.existsSync(fmcgCover), "Missing FMCG Multi-Country Sales project cover");
-  assert.ok(fs.statSync(fmcgCover).size > 100_000, "FMCG Multi-Country Sales project cover is unexpectedly small");
+  assert.equal(fs.readFileSync(fmcgCover).subarray(8, 12).toString(), "WEBP");
   assert.match(script, /\.role-switcher-options \[data-role\]/);
   assert.doesNotMatch(script, /\$\$\('\[data-role\]'\)/);
 });
@@ -235,9 +235,18 @@ test("Nile Sales adds a bilingual DA case study and links to its actual reposito
   const html = fs.readFileSync(path.join(__dirname, "..", "index.html"), "utf8");
   const card = html.match(/<article aria-label="Nile Sales"[\s\S]*?<\/article>/)[0];
   assert.match(card, /href="https:\/\/github\.com\/lehoanggiavi\/Nile_Sale"/);
-  assert.match(card, /images\/projects\/nile-sales-cover\.png/);
+  assert.match(card, /images\/editorial\/nile-sales-cover\.webp/);
   assert.equal(roleProfiles.da.projectPriorities["nile-sales"], 5);
   assert.match(roleProfiles.da.copy.en.projects.descriptions["nile-sales"], /sales-source rows/);
   assert.match(roleProfiles.da.copy.en.projects.descriptions["nile-sales"], /29\.26%/);
   assert.match(roleProfiles.da.copy.vi.projects.descriptions["nile-sales"], /giới hạn mã đơn\/khách/);
+});
+
+test("all referenced local assets exist and background media do not autoplay", () => {
+  const root = path.join(__dirname, "..");
+  const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+  assert.doesNotMatch(html, /<video\b[^>]*\bautoplay\b/i);
+  for (const [, relativePath] of html.matchAll(/(?:src|href)="((?:images|assets)\/[^"]+)"/g)) {
+    assert.ok(fs.existsSync(path.join(root, relativePath)), `Missing page asset: ${relativePath}`);
+  }
 });

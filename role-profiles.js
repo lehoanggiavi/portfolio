@@ -25,10 +25,10 @@ const roleProfiles = {
         },
         hero: {
           eyebrow: "AI ENGINEERING · COMPUTER VISION · LLM SYSTEMS",
-          titlePrimary: "Building practical AI systems",
-          titleSecondary: "from model to deployment.",
+          titlePrimary: "Practical AI.",
+          titleSecondary: "From model to deployment.",
           roleLabel: "Le Hoang Gia Vi — Fresher AI Engineer",
-          description: "Data Science graduate with practical internship experience in machine learning, computer vision, and AWS cloud deployment. Hands-on experience developing real-time vision pipelines and LLM/RAG applications, bridging the gap between experimental models and functional services. Focused on code reliability, efficient deployment, and continuous performance monitoring to deliver practical AI solutions.",
+          description: "Data Science graduate building real-time computer vision and LLM/RAG applications, with hands-on experience taking models from evaluation to deployment on AWS.",
           primaryAction: "Explore AI Projects",
           status: "Open to Fresher AI Engineer opportunities",
           technologies: [
@@ -79,7 +79,7 @@ const roleProfiles = {
           description: "I am currently seeking an AI Engineer role where I can contribute to machine learning, computer vision, retrieval and cloud AI solutions.",
         },
         footer: {
-          description: "Building practical AI systems with clear research and engineering thinking.",
+          description: "Practical AI, grounded in research and engineering.",
           status: "Available for AI Engineer opportunities",
         },
       },
@@ -90,10 +90,10 @@ const roleProfiles = {
         },
         hero: {
           eyebrow: "KỸ THUẬT AI · THỊ GIÁC MÁY TÍNH · HỆ THỐNG LLM",
-          titlePrimary: "Xây dựng hệ thống AI thực tiễn",
-          titleSecondary: "từ mô hình đến triển khai.",
+          titlePrimary: "AI thực tiễn.",
+          titleSecondary: "Từ mô hình đến triển khai.",
           roleLabel: "Le Hoang Gia Vi — Kỹ sư AI Fresher",
-          description: "Tốt nghiệp ngành Khoa học Dữ liệu với kinh nghiệm thực tập thực tế về học máy, thị giác máy tính và triển khai trên AWS. Có kinh nghiệm phát triển pipeline thị giác thời gian thực và ứng dụng LLM/RAG, kết nối mô hình thử nghiệm với dịch vụ hoạt động thực tế. Tập trung vào độ tin cậy của mã nguồn, triển khai hiệu quả và giám sát hiệu năng liên tục để cung cấp giải pháp AI thiết thực.",
+          description: "Tốt nghiệp ngành Khoa học Dữ liệu. Tôi xây dựng hệ thống thị giác máy tính thời gian thực và ứng dụng LLM/RAG, với kinh nghiệm trực tiếp đánh giá và triển khai mô hình trên AWS.",
           primaryAction: "Khám phá dự án AI",
           status: "Sẵn sàng cho các vị trí Kỹ sư AI Fresher",
           technologies: [
@@ -144,7 +144,7 @@ const roleProfiles = {
           description: "Tôi hiện tìm kiếm vị trí Kỹ sư AI, nơi tôi có thể đóng góp vào các giải pháp học máy, thị giác máy tính, truy xuất và AI đám mây.",
         },
         footer: {
-          description: "Xây dựng hệ thống AI thực tiễn với tư duy nghiên cứu và kỹ thuật rõ ràng.",
+          description: "AI thực tiễn. với tư duy nghiên cứu và kỹ thuật rõ ràng.",
           status: "Sẵn sàng cho các cơ hội Kỹ sư AI",
         },
       },
@@ -486,7 +486,7 @@ const roleProfiles = {
         },
         hero: {
           eyebrow: "DATA ENGINEERING · SQL · CLOUD DATA PIPELINES",
-          titlePrimary: "Building reliable data foundations",
+          titlePrimary: "Reliable data foundations",
           titleSecondary: "for analytics and ML.",
           roleLabel: "Le Hoang Gia Vi — Fresher Data Engineer",
           description: "Data Science graduate with hands-on experience designing SQL data models and developing automated AWS data pipelines for BI and machine learning workflows. Proficient in source ingestion, pipeline orchestration, and automated data quality checks. Dedicated to delivering clean, traceable, and reliable datasets that support downstream analytics.",
@@ -551,7 +551,7 @@ const roleProfiles = {
         },
         hero: {
           eyebrow: "KỸ THUẬT DỮ LIỆU · SQL · PIPELINE DỮ LIỆU ĐÁM MÂY",
-          titlePrimary: "Xây dựng nền tảng dữ liệu đáng tin",
+          titlePrimary: "Nền tảng dữ liệu đáng tin",
           titleSecondary: "cho phân tích và ML.",
           roleLabel: "Le Hoang Gia Vi — Data Engineer Fresher",
           description: "Tốt nghiệp ngành Khoa học Dữ liệu với kinh nghiệm thực hành thiết kế mô hình dữ liệu SQL và phát triển pipeline AWS tự động cho BI và học máy. Có năng lực thu thập dữ liệu nguồn, điều phối pipeline và kiểm tra chất lượng dữ liệu tự động. Chú trọng cung cấp dữ liệu sạch, có thể truy vết và đáng tin cậy để phục vụ phân tích phía sau.",

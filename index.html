@@ -5,29 +5,17 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="Le Hoang Gia Vi — AI Engineer portfolio featuring machine learning, computer vision, data systems, and applied AI projects" name="description"/>
-<meta content="#09090b" name="theme-color"/>
+<meta content="#10152b" name="theme-color"/>
 <title>Le Hoang Gia Vi | AI Engineer</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+<link href="images/editorial/mark.svg" rel="icon" type="image/svg+xml"/>
 <link href="style.css" rel="stylesheet"/>
 </head>
 <body>
-<div aria-hidden="true" class="site-video-background">
-<video autoplay="" id="site-video" loop="" muted="" playsinline="" poster="images/hero-poster.svg" preload="auto">
-<source src="videos/hero-video.mp4" type="video/mp4"/>
-</video>
-<div class="site-video-color"></div>
-<div class="site-video-overlay"></div>
-<div class="site-video-vignette"></div>
-</div>
-<button aria-label="Pause background video" class="video-toggle" id="video-toggle" title="Pause background video" type="button">
-<iconify-icon icon="lucide:pause"></iconify-icon>
-</button>
-<canvas aria-hidden="true" id="network-canvas"></canvas>
-<div aria-hidden="true" class="site-noise"></div>
-<div aria-hidden="true" class="cursor-glow"></div>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <div aria-hidden="true" class="scroll-progress"><span></span></div>
 <nav class="glass-nav" id="navbar">
 <div class="nav-inner">
@@ -41,11 +29,11 @@
 </span>
 </a>
 <div aria-label="Main navigation" class="desktop-nav">
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#research">Research</a>
 <a href="#about">About</a>
 <a href="#expertise">Expertise</a>
-<a href="#experience">Experience</a>
-<a href="#projects">Projects</a>
-<a href="#research">Research</a>
 <a href="#contact">Contact</a>
 </div>
 <div class="nav-actions">
@@ -63,20 +51,18 @@
 </div>
 </div>
 <div class="mobile-nav" id="mobile-nav">
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#research">Research</a>
 <a href="#about">About</a>
 <a href="#expertise">Expertise</a>
-<a href="#experience">Experience</a>
-<a href="#projects">Projects</a>
-<a href="#research">Research</a>
 <a href="#contact">Contact</a>
 <a data-role-cv-link="" href="assets/Le_Hoang_Gia_Vi_CV_AI_Engineer.pdf" rel="noopener noreferrer" target="_blank">Download CV</a>
 </div>
 </nav>
-<main>
+<main id="main-content" tabindex="-1">
 <!-- HERO -->
 <header class="hero" id="home">
-<div aria-hidden="true" class="hero-aurora"></div>
-<div aria-hidden="true" class="hero-grid"></div>
 <div class="container hero-layout">
 <div class="hero-copy">
 <div class="hero-eyebrow reveal reveal-up" id="role-eyebrow">
@@ -84,14 +70,14 @@
             AI ENGINEERING · COMPUTER VISION · LLM SYSTEMS
           </div>
 <h1 class="hero-title">
-<span class="title-line reveal-title" id="role-title-primary">Building practical AI systems</span>
-<span class="title-line text-gradient reveal-title delay-1" id="role-title-secondary">from model to deployment.</span>
+<span class="title-line reveal-title" id="role-title-primary">Practical AI.</span>
+<span class="title-line text-gradient reveal-title delay-1" id="role-title-secondary">From model to deployment.</span>
 </h1>
 <p class="hero-role reveal reveal-up delay-2" id="role-hero-label">
             Le Hoang Gia Vi — Fresher AI Engineer
           </p>
 <p class="hero-description reveal reveal-up delay-3" id="role-hero-description">
-Data Science graduate with practical internship experience in machine learning, computer vision, and AWS cloud deployment. Hands-on experience developing real-time vision pipelines and LLM/RAG applications, bridging the gap between experimental models and functional services. Focused on code reliability, efficient deployment, and continuous performance monitoring to deliver practical AI solutions.
+Data Science graduate building real-time computer vision and LLM/RAG applications, with hands-on experience taking models from evaluation to deployment on AWS.
 </p>
 <div class="hero-actions reveal reveal-up delay-4">
 <a class="button button-primary magnetic" href="#projects" id="role-primary-action">
@@ -109,9 +95,11 @@ Data Science graduate with practical internship experience in machine learning, 
           </div>
 </div>
 <div class="hero-portrait-wrap reveal reveal-scale delay-2">
-<div aria-hidden="true" class="portrait-halo"></div>
-<figure class="section-image hero-portrait" data-parallax="0.035" data-tilt="">
-<img alt="Le Hoang Gia Vi professional portrait" onerror="this.src='images/placeholder-portrait.svg'" src="images/Vi_mini_3_1.jpg"/>
+<div aria-hidden="true" class="portrait-grid"></div>
+<div aria-hidden="true" class="portrait-cross cross-tl">+</div>
+<div aria-hidden="true" class="portrait-cross cross-br">+</div>
+<figure class="section-image hero-portrait">
+<img alt="Le Hoang Gia Vi professional portrait" fetchpriority="high" decoding="async" src="images/editorial/Vi_mini_3_1.webp"/>
 <figcaption>
 <span id="role-portrait-title">AI Engineer</span>
 <strong>Machine Learning · Applied AI</strong>
@@ -150,152 +138,230 @@ Data Science graduate with practical internship experience in machine learning, 
 </div>
 </div>
 </section>
-<!-- ABOUT -->
-<section class="section section-dark" id="about">
-<div aria-hidden="true" class="section-orb section-orb-left"></div>
-<div class="container split-section">
-<div class="media-column reveal reveal-left">
-<div class="media-frame" data-parallax="0.022" data-tilt="">
-<img alt="Le Hoang Gia Vi academic portrait" onerror="this.src='images/placeholder-academic.svg'" src="images/Vi.jpg"/>
-<div class="media-overlay"></div>
-<div class="media-label">
-<small>ABOUT ME</small>
-<strong>Research mindset. Practical delivery.</strong>
-</div>
-</div>
-</div>
-<div class="content-column reveal reveal-right">
-<span class="section-kicker">ABOUT</span>
-<h2 id="role-about-heading">From AI experiments to <em>useful systems.</em></h2>
-<p id="role-about-first">
-            I am a <strong>Data Science</strong> graduate with hands-on experience
-            in computer vision, machine learning, LLM-based applications and cloud AI deployment.
-            My work covers model training, evaluation, real-time inference, retrieval systems
-            and end-to-end AI pipelines.
-          </p>
-<p id="role-about-second">
-            I care about AI systems that are accurate in tests and also simple to reproduce,
-            efficient to run and useful in real applications.
-          </p>
-<div class="about-points" id="role-about-points">
-<div>
-<iconify-icon icon="lucide:chart-no-axes-combined"></iconify-icon>
-<span>
-<strong>Machine learning &amp; AI engineering</strong>
-                Modeling, evaluation and delivery for reliable AI systems.
-              </span>
-</div>
-<div>
-<iconify-icon icon="lucide:brain-circuit"></iconify-icon>
-<span>
-<strong>Computer vision &amp; retrieval</strong>
-                YOLO, deep learning, RAG and LLM-based data applications.
-              </span>
-</div>
-<div>
-<iconify-icon icon="lucide:lightbulb"></iconify-icon>
-<span>
-<strong>Cloud &amp; data delivery</strong>
-                AWS services, data pipelines and AI workflows ready for real use.
-              </span>
-</div>
-</div>
-<div class="stats-row">
-<div>
-<strong data-count="3.38" data-decimals="2">3.38</strong>
-<span>GPA / 4.0</span>
-</div>
-<div>
-<strong data-count="2">2</strong>
-<span>AI &amp; Cloud Internships</span>
-</div>
-<div>
-<strong data-count="5">5</strong>
-<span>Accepted Papers</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- EXPERTISE -->
-<section class="section section-black" id="expertise">
-<div aria-hidden="true" class="section-orb section-orb-right"></div>
+<!-- PROJECTS -->
+<section class="section section-dark projects-section" id="projects">
 <div class="container">
-<div class="section-heading reveal reveal-up">
-<span class="section-kicker" id="role-expertise-kicker">CORE EXPERTISE</span>
-<h2 id="role-expertise-heading">Skills for building <em>practical AI systems.</em></h2>
-<p id="role-expertise-description">
-            I focus on model development, computer vision, retrieval-based applications
-            and clean engineering work that turns experiments into usable systems.
-          </p>
-</div>
-<div class="expertise-top">
-<figure class="expertise-photo reveal reveal-left" data-parallax="0.018" data-tilt="">
-<img alt="Le Hoang Gia Vi working on an AI project" onerror="this.src='images/placeholder-project.svg'" src="images/Vi_mini_1_1.jpg"/>
-<figcaption>
-<span>BUILDING MODE</span>
-<strong>From raw data to useful products.</strong>
-</figcaption>
-</figure>
-<div class="expertise-list">
-<article class="expertise-card spotlight-card reveal reveal-right">
-<div class="expertise-index">01</div>
-<div class="expertise-icon">
-<iconify-icon icon="lucide:database-zap"></iconify-icon>
-</div>
+<div class="projects-heading projects-heading-full reveal reveal-up">
 <div>
-<h3>Machine Learning &amp; Deep Learning</h3>
-<p>
-                  Train, evaluate and improve ML and deep learning models for classification,
-                  forecasting and imbalanced data.
-                </p>
-<div class="tag-row">
-<span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>XGBoost</span>
+<span class="section-kicker" id="role-projects-kicker">FEATURED AI SYSTEMS</span>
+<h2 id="role-projects-heading">Selected work showing how I <em>build AI systems.</em></h2>
 </div>
+<div class="projects-heading-copy">
+<p class="projects-subtitle" id="role-projects-subtitle">The first three projects are the strongest examples from my CV. Use the arrows to explore more AI, data and research repositories.</p>
+<div aria-live="polite" class="projects-summary"><iconify-icon icon="lucide:gallery-horizontal-end"></iconify-icon><strong id="repoRange">1–3</strong><span>of <b id="repoCount">14</b> repositories</span></div>
+</div>
+</div>
+<div class="project-toolbar reveal reveal-up">
+<div aria-label="Filter repositories" class="project-filters">
+<button aria-pressed="true" class="active" data-filter="all" type="button">All</button>
+<button aria-pressed="false" data-filter="cv" type="button">Computer Vision</button>
+<button aria-pressed="false" data-filter="data" type="button">Data &amp; BI</button>
+<button aria-pressed="false" data-filter="ml" type="button">Machine Learning</button>
+<button aria-pressed="false" data-filter="nlp" type="button">NLP &amp; LLM</button>
+</div>
+<a class="all-repositories-link" href="https://github.com/lehoanggiavi?tab=repositories" rel="noopener noreferrer" target="_blank">
+            All repositories
+            <iconify-icon icon="lucide:arrow-up-right"></iconify-icon>
+</a>
+</div>
+<div class="repo-carousel-shell reveal reveal-up"><div aria-labelledby="role-projects-heading" class="repo-carousel-viewport" id="repoViewport" role="region"><div class="repo-carousel-track" id="repoTrack">
+<article aria-label="FMCG Multi-Country Sales" class="repo-card spotlight-card" data-category="data" data-priority="11" data-project-id="fmcg-multi-country-sales" role="group">
+<a aria-label="Open FMCG Multi-Country Sales repository" class="repo-card-media" href="https://github.com/lehoanggiavi/FMCGMultiCountrySalesDataset" rel="noopener noreferrer" target="_blank">
+<img alt="FMCG multi-country sales analytics visual with multi-country product data and forecasting" decoding="async" loading="lazy" src="images/editorial/fmcg-multi-country-sales-cover.webp"/>
+<span class="repo-card-number">01</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Data &amp; BI</span><time>Sep 2026</time></div>
+<h3>FMCG Multi-Country Sales</h3>
+<p>Analyzed 1.05M FMCG sales records across six countries, connecting SKU concentration, channels and promotions with planning guardrails; the top 20% of SKUs generated 50.04% of net sales and XGBoost reached 26.97% test WAPE.</p>
+<div class="tag-row"><span>SQL</span><span>Power BI</span><span>XGBoost</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/FMCGMultiCountrySalesDataset" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
 </div>
 </article>
-<article class="expertise-card spotlight-card reveal reveal-right">
-<div class="expertise-index">02</div>
-<div class="expertise-icon">
-<iconify-icon icon="lucide:brain"></iconify-icon>
-</div>
-<div>
-<h3>Computer Vision</h3>
-<p>
-                  Build image and real-time vision pipelines for detection, recognition,
-                  preprocessing and faster inference.
-                </p>
-<div class="tag-row">
-<span>YOLO</span><span>YOLOX</span><span>OpenCV</span><span>CNN-Transformer</span>
-</div>
+<article aria-label="F&amp;B Supply Chain" class="repo-card spotlight-card" data-category="data" data-priority="10" data-project-id="fnb-supply-chain" role="group">
+<a aria-label="Open F&amp;B Supply Chain repository" class="repo-card-media" href="https://github.com/lehoanggiavi/F-B-Supply-Chain" rel="noopener noreferrer" target="_blank">
+<img alt="F&amp;B Supply Chain analytics and cold-chain logistics visual" decoding="async" loading="lazy" src="images/editorial/fnb-supply-chain-cover.webp"/>
+<span class="repo-card-number">01</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Data &amp; BI</span><time>Aug 2026</time></div>
+<h3>F&amp;B Supply Chain</h3>
+<p>Built a Power BI supply-chain dashboard after EDA and data-quality checks; validated 11 KPIs including 2,200 orders, 34.40% gross margin and 92.55% OTIF.</p>
+<div class="tag-row"><span>Pandas</span><span>Power BI</span><span>DAX</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/F-B-Supply-Chain" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
 </div>
 </article>
-<article class="expertise-card spotlight-card reveal reveal-right">
-<div class="expertise-index">03</div>
-<div class="expertise-icon">
-<iconify-icon icon="lucide:bot"></iconify-icon>
-</div>
-<div>
-<h3>LLM &amp; AI Applications</h3>
-<p>
-                  Build retrieval-based AI apps that connect data pipelines, embeddings,
-                  LLMs and easy-to-use interfaces.
-                </p>
-<div class="tag-row">
-<span>RAG</span><span>LangChain</span><span>FAISS / Chroma</span><span>Streamlit</span>
-</div>
+<article aria-label="Xóm Bank" class="repo-card spotlight-card" data-category="data" data-priority="6" data-project-id="xom-bank" role="group">
+<a aria-label="Open Xóm Bank repository" class="repo-card-media" href="https://github.com/lehoanggiavi/Banking" rel="noopener noreferrer" target="_blank">
+<img alt="Xóm Bank banking analytics and customer segmentation visual" decoding="async" loading="lazy" src="images/editorial/xom-bank-cover.webp"/>
+<span class="repo-card-number">01</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Data &amp; BI</span><time>Jul 2026</time></div>
+<h3>Xóm Bank</h3>
+<p>Built a banking analytics pipeline with SQL Server, Power BI and K-Means segmentation, using 157K+ transactions and 2K+ customer profiles.</p>
+<div class="tag-row"><span>SQL Server</span><span>Power BI</span><span>K-Means</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/Banking" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
 </div>
 </article>
+<article aria-label="Smart Class" class="repo-card spotlight-card" data-category="cv" data-priority="1" data-project-id="smart-class" role="group">
+<a aria-label="Open Smart Class repository" class="repo-card-media" href="https://github.com/lehoanggiavi/smart_class" rel="noopener noreferrer" target="_blank">
+<img alt="Smart Class intelligent classroom and emotion analytics visual" decoding="async" loading="lazy" src="images/editorial/smart-class-cover.webp"/>
+<span class="repo-card-number">02</span>
+<span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Computer Vision</span><time>Mar–Jun 2025</time></div>
+<h3>Smart Class</h3>
+<p>Led a real-time classroom monitoring system with 90% emotion classification and 95% identity recognition accuracy; showed trends for early support.</p>
+<div class="tag-row"><span>OpenCV</span><span>CNN</span><span>Face Recognition</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/smart_class" rel="noopener noreferrer" target="_blank">
+                View repository <iconify-icon icon="lucide:github"></iconify-icon>
+</a>
 </div>
+</article>
+<article aria-label="CLEN" class="repo-card spotlight-card" data-category="cv" data-priority="4" data-project-id="clen" role="group">
+<a aria-label="Open CLEN repository" class="repo-card-media" href="https://github.com/lehoanggiavi/CLEN" rel="noopener noreferrer" target="_blank">
+<img alt="CLEN facial emotion recognition model visual" decoding="async" loading="lazy" src="images/editorial/clen-cover.webp"/>
+<span class="repo-card-number">03</span>
+<span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Computer Vision</span><time>2026</time></div>
+<h3>CLEN</h3>
+<p>Lightweight CNN-Transformer pipeline for real-time facial emotion recognition across eight classes.</p>
+<div class="tag-row"><span>YOLOv11</span><span>CNN-Transformer</span><span>FER</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/CLEN" rel="noopener noreferrer" target="_blank">
+                View repository <iconify-icon icon="lucide:github"></iconify-icon>
+</a>
 </div>
+</article>
+<article aria-label="InsuranceOps" class="repo-card spotlight-card" data-category="data" data-priority="12" data-project-id="insurance-ops" role="group">
+<a aria-label="Open InsuranceOps project website" class="repo-card-media" href="https://lehoanggiavi.github.io/Insurance/" rel="noopener noreferrer" target="_blank">
+<img alt="InsuranceOps Power BI dashboard showing complaint volumes, resolution time and customer feedback" decoding="async" loading="lazy" src="images/editorial/insurance-ops-cover.webp"/>
+<span class="repo-card-number">12</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Data &amp; BI</span><time>Oct 2026</time></div>
+<h3>InsuranceOps</h3>
+<p>Across 13,846 complaints, resolution averaged 12.85 days versus a 7-day median, highlighting long-running cases. Recommended reviewing priority cases and CRO intake, and improving status logging: only 31.42% of complaints had recorded status history.</p>
+<div class="tag-row"><span>Python</span><span>Power BI</span><span>DAX</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/Insurance" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
+</div>
+</article>
+<article aria-label="GiaoNgon" class="repo-card spotlight-card" data-category="data" data-priority="13" data-project-id="giaongon" role="group">
+<a aria-label="Open GiaoNgon repository" class="repo-card-media" href="https://github.com/lehoanggiavi/GiaoNgon" rel="noopener noreferrer" target="_blank">
+<img alt="GiaoNgon Power BI dashboard showing order volumes, cancellations and delivery performance" decoding="async" loading="lazy" src="images/editorial/giaongon-cover.webp"/>
+<span class="repo-card-number">13</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Data &amp; BI</span><time>Oct 2026</time></div>
+<h3>GiaoNgon</h3>
+<p>Analyzed 6,073 food-delivery orders; late delivery rose from 5.97% in March to 25.08% in August as volume grew 24.35%. Recommended reviewing evening operations and testing changes against delivery reliability and cancellations.</p>
+<div class="tag-row"><span>Python</span><span>Power BI</span><span>DAX</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/GiaoNgon" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
+</div>
+</article>
+<article aria-label="Nile Sales" class="repo-card spotlight-card" data-category="data" data-priority="14" data-project-id="nile-sales" role="group">
+<a aria-label="Open Nile Sales repository" class="repo-card-media" href="https://github.com/lehoanggiavi/Nile_Sale" rel="noopener noreferrer" target="_blank">
+<img alt="Nile Sales Power BI overview showing monthly recorded value, growth and product contribution" decoding="async" loading="lazy" src="images/editorial/nile-sales-cover.webp"/>
+<span class="repo-card-number">14</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Data &amp; BI</span><time>Oct 2026</time></div>
+<h3>Nile Sales</h3>
+<p>Analyzed 9,705 sales-source rows with Python and Power BI; July's recorded value rose 22.72%, with two Makeup SKUs contributing 29.26% of the increase. Built a three-page dashboard and business report, documenting unresolved order/customer identifiers and metric limits.</p>
+<div class="tag-row"><span>Python</span><span>Power BI</span><span>DAX</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/Nile_Sale" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
+</div>
+</article>
+<article aria-label="DAGPT" class="repo-card spotlight-card" data-category="nlp" data-priority="3" data-project-id="dagpt" role="group">
+<a aria-label="Open DAGPT repository" class="repo-card-media" href="https://github.com/lehoanggiavi/dagpt" rel="noopener noreferrer" target="_blank">
+<img alt="DAGPT natural-language data analysis visual" decoding="async" loading="lazy" src="images/editorial/dagpt-cover.webp"/>
+<span class="repo-card-number">04</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>NLP &amp; LLM</span><time>Aug–Sep 2025</time></div>
+<h3>DAGPT</h3>
+<p>Built a Streamlit LLM assistant that turns uploaded CSV files and plain-language questions into analysis and interactive charts.</p>
+<div class="tag-row"><span>LangChain</span><span>LLM</span><span>Streamlit</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/dagpt" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
+</div>
+</article>
+<article aria-label="CacaoShield" class="repo-card spotlight-card" data-category="cv" data-priority="5" data-project-id="cacao-shield" role="group">
+<a aria-label="Open CacaoShield repository" class="repo-card-media" href="https://github.com/lehoanggiavi/cacao_shield" rel="noopener noreferrer" target="_blank">
+<img alt="CacaoShield cocoa disease detection visual" decoding="async" loading="lazy" src="images/editorial/cacao-shield-cover.webp"/>
+<span class="repo-card-number">05</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Computer Vision</span><time>2025</time></div>
+<h3>CacaoShield</h3>
+<p>Transfer-learning system for recognizing diseases on cocoa pods from images.</p>
+<div class="tag-row"><span>Transfer Learning</span><span>Classification</span><span>Agritech</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/cacao_shield" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
+</div>
+</article>
+<article aria-label="Fraud Detection" class="repo-card spotlight-card" data-category="ml" data-priority="2" data-project-id="fraud-detection" role="group">
+<a aria-label="Open Fraud Detection repository" class="repo-card-media" href="https://github.com/lehoanggiavi/ccfd" rel="noopener noreferrer" target="_blank">
+<img alt="Fraud Detection financial risk analysis visual" decoding="async" loading="lazy" src="images/editorial/fraud-detection-cover.webp"/>
+<span class="repo-card-number">06</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Machine Learning</span><time>Oct–Nov 2025</time></div>
+<h3>Fraud Detection</h3>
+<p>Built a fraud-detection pipeline for imbalanced data using Bi-LSTM and SMOTE-ENN, reaching AUC 0.990 and Recall 0.953.</p>
+<div class="tag-row"><span>Bi-LSTM</span><span>SMOTE-ENN</span><span>Fintech</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/ccfd" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
+</div>
+</article>
+<article aria-label="Parking Slot" class="repo-card spotlight-card" data-category="cv" data-priority="7" data-project-id="parking-slot" role="group">
+<a aria-label="Open Parking Slot repository" class="repo-card-media" href="https://github.com/lehoanggiavi/Parking_Car_Slot/tree/master" rel="noopener noreferrer" target="_blank">
+<img alt="Parking Slot computer vision availability visual" decoding="async" loading="lazy" src="images/editorial/parking-slot-cover.webp"/>
+<span class="repo-card-number">07</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Computer Vision</span><time>2024</time></div>
+<h3>Parking Slot</h3>
+<p>Camera-based system for identifying available parking spaces in real time.</p>
+<div class="tag-row"><span>OpenCV</span><span>CNN</span><span>Real-time</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/Parking_Car_Slot/tree/master" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
+</div>
+</article>
+<article aria-label="Heart Disease" class="repo-card spotlight-card" data-category="ml" data-priority="8" data-project-id="heart-disease" role="group">
+<a aria-label="Open Heart Disease repository" class="repo-card-media" href="https://github.com/lehoanggiavi/heart_disease" rel="noopener noreferrer" target="_blank">
+<img alt="Heart Disease clinical risk classification visual" decoding="async" loading="lazy" src="images/editorial/heart-disease-cover.webp"/>
+<span class="repo-card-number">08</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Machine Learning</span><time>2024</time></div>
+<h3>Heart Disease</h3>
+<p>Classification workflow for analyzing patient indicators and predicting disease risk.</p>
+<div class="tag-row"><span>Scikit-learn</span><span>Pandas</span><span>Classification</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/heart_disease" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
+</div>
+</article>
+<article aria-label="VNStock AI Analyst" class="repo-card spotlight-card" data-category="nlp" data-priority="9" data-project-id="vnstock-ai" role="group">
+<a aria-label="Open VNStock AI Analyst repository" class="repo-card-media" href="https://github.com/lehoanggiavi/VNStock_AI" rel="noopener noreferrer" target="_blank">
+<img alt="VNStock AI Analyst financial RAG visual" decoding="async" loading="lazy" src="images/editorial/vnstock-ai-cover.webp"/>
+<span class="repo-card-number">09</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
+</a>
+<div class="repo-card-body">
+<div class="repo-meta"><span>Financial AI</span><time>2026</time></div>
+<h3>VNStock AI Analyst</h3>
+<p>FullRAG and agent-based system for VN30 stock analysis using financial data, news and reports.</p>
+<div class="tag-row"><span>LangGraph</span><span>Qdrant</span><span>RAG</span></div>
+<a class="repo-link" href="https://github.com/lehoanggiavi/VNStock_AI" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
+</div>
+</article>
+</div></div><button aria-label="Show previous repositories" class="repo-carousel-button repo-carousel-prev" id="repoPrev" type="button"><iconify-icon icon="lucide:arrow-left"></iconify-icon></button><button aria-label="Show next repositories" class="repo-carousel-button repo-carousel-next" id="repoNext" type="button"><iconify-icon icon="lucide:arrow-right"></iconify-icon></button></div>
 </div>
 </section>
 <!-- EXPERIENCE -->
 <section class="section section-dark" id="experience">
 <div class="container journey-layout">
 <div class="journey-media reveal reveal-left">
-<figure class="journey-photo" data-parallax="0.02" data-tilt="">
-<img alt="Le Hoang Gia Vi at an academic or research activity" onerror="this.src='images/placeholder-research.svg'" src="images/Vi_NCKH_1.jpg"/>
+<figure class="journey-photo">
+<img loading="lazy" decoding="async" alt="Le Hoang Gia Vi at an academic or research activity" src="images/editorial/Vi_NCKH_1.webp"/>
 <figcaption>
 <span>PERSONAL JOURNEY</span>
 <strong>Learning through projects, teamwork and research.</strong>
@@ -340,224 +406,6 @@ Data Science graduate with practical internship experience in machine learning, 
 </div>
 </div>
 </section>
-<!-- PROJECTS -->
-<section class="section section-dark projects-section" id="projects">
-<div class="container">
-<div class="projects-heading projects-heading-full reveal reveal-up">
-<div>
-<span class="section-kicker" id="role-projects-kicker">FEATURED AI SYSTEMS</span>
-<h2 id="role-projects-heading">Selected work showing how I <em>build AI systems.</em></h2>
-</div>
-<div class="projects-heading-copy">
-<p class="projects-subtitle" id="role-projects-subtitle">The first three projects are the strongest examples from my CV. Use the arrows to explore more AI, data and research repositories.</p>
-<div aria-live="polite" class="projects-summary"><iconify-icon icon="lucide:gallery-horizontal-end"></iconify-icon><strong id="repoRange">1–3</strong><span>of <b id="repoCount">14</b> repositories</span></div>
-</div>
-</div>
-<div class="project-toolbar reveal reveal-up">
-<div aria-label="Filter repositories" class="project-filters">
-<button aria-pressed="true" class="active" data-filter="all" type="button">All</button>
-<button aria-pressed="false" data-filter="cv" type="button">Computer Vision</button>
-<button aria-pressed="false" data-filter="data" type="button">Data &amp; BI</button>
-<button aria-pressed="false" data-filter="ml" type="button">Machine Learning</button>
-<button aria-pressed="false" data-filter="nlp" type="button">NLP &amp; LLM</button>
-</div>
-<a class="all-repositories-link" href="https://github.com/lehoanggiavi?tab=repositories" rel="noopener noreferrer" target="_blank">
-            All repositories
-            <iconify-icon icon="lucide:arrow-up-right"></iconify-icon>
-</a>
-</div>
-<div class="repo-carousel-shell reveal reveal-up"><button aria-label="Show previous repositories" class="repo-carousel-button repo-carousel-prev" id="repoPrev" type="button"><iconify-icon icon="lucide:arrow-left"></iconify-icon></button><div class="repo-carousel-viewport" id="repoViewport"><div aria-live="polite" class="repo-carousel-track" id="repoTrack">
-<article aria-label="FMCG Multi-Country Sales" class="repo-card spotlight-card" data-category="data" data-priority="11" data-project-id="fmcg-multi-country-sales" role="group" tabindex="0">
-<a aria-label="Open FMCG Multi-Country Sales repository" class="repo-card-media" href="https://github.com/lehoanggiavi/FMCGMultiCountrySalesDataset" rel="noopener noreferrer" target="_blank">
-<img alt="FMCG multi-country sales analytics visual with multi-country product data and forecasting" decoding="async" loading="lazy" src="images/projects/fmcg-multi-country-sales-cover.png"/>
-<span class="repo-card-number">01</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Data &amp; BI</span><time>Sep 2026</time></div>
-<h3>FMCG Multi-Country Sales</h3>
-<p>Analyzed 1.05M FMCG sales records across six countries, connecting SKU concentration, channels and promotions with planning guardrails; the top 20% of SKUs generated 50.04% of net sales and XGBoost reached 26.97% test WAPE.</p>
-<div class="tag-row"><span>SQL</span><span>Power BI</span><span>XGBoost</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/FMCGMultiCountrySalesDataset" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="F&amp;B Supply Chain" class="repo-card spotlight-card" data-category="data" data-priority="10" data-project-id="fnb-supply-chain" role="group" tabindex="0">
-<a aria-label="Open F&amp;B Supply Chain repository" class="repo-card-media" href="https://github.com/lehoanggiavi/F-B-Supply-Chain" rel="noopener noreferrer" target="_blank">
-<img alt="F&amp;B Supply Chain analytics and cold-chain logistics visual" decoding="async" loading="lazy" src="images/projects/fnb-supply-chain-cover.png"/>
-<span class="repo-card-number">01</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Data &amp; BI</span><time>Aug 2026</time></div>
-<h3>F&amp;B Supply Chain</h3>
-<p>Built a Power BI supply-chain dashboard after EDA and data-quality checks; validated 11 KPIs including 2,200 orders, 34.40% gross margin and 92.55% OTIF.</p>
-<div class="tag-row"><span>Pandas</span><span>Power BI</span><span>DAX</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/F-B-Supply-Chain" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="Xóm Bank" class="repo-card spotlight-card" data-category="data" data-priority="6" data-project-id="xom-bank" role="group" tabindex="0">
-<a aria-label="Open Xóm Bank repository" class="repo-card-media" href="https://github.com/lehoanggiavi/Banking" rel="noopener noreferrer" target="_blank">
-<img alt="Xóm Bank banking analytics and customer segmentation visual" decoding="async" loading="lazy" src="images/projects/xom-bank-cover.png"/>
-<span class="repo-card-number">01</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Data &amp; BI</span><time>Jul 2026</time></div>
-<h3>Xóm Bank</h3>
-<p>Built a banking analytics pipeline with SQL Server, Power BI and K-Means segmentation, using 157K+ transactions and 2K+ customer profiles.</p>
-<div class="tag-row"><span>SQL Server</span><span>Power BI</span><span>K-Means</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/Banking" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="Smart Class" class="repo-card spotlight-card" data-category="cv" data-priority="1" data-project-id="smart-class" role="group" tabindex="0">
-<a aria-label="Open Smart Class repository" class="repo-card-media" href="https://github.com/lehoanggiavi/smart_class" rel="noopener noreferrer" target="_blank">
-<img alt="Smart Class intelligent classroom and emotion analytics visual" decoding="async" loading="lazy" src="images/projects/smart-class-cover.png"/>
-<span class="repo-card-number">02</span>
-<span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Computer Vision</span><time>Mar–Jun 2025</time></div>
-<h3>Smart Class</h3>
-<p>Led a real-time classroom monitoring system with 90% emotion classification and 95% identity recognition accuracy; showed trends for early support.</p>
-<div class="tag-row"><span>OpenCV</span><span>CNN</span><span>Face Recognition</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/smart_class" rel="noopener noreferrer" target="_blank">
-                View repository <iconify-icon icon="lucide:github"></iconify-icon>
-</a>
-</div>
-</article>
-<article aria-label="CLEN" class="repo-card spotlight-card" data-category="cv" data-priority="4" data-project-id="clen" role="group" tabindex="0">
-<a aria-label="Open CLEN repository" class="repo-card-media" href="https://github.com/lehoanggiavi/CLEN" rel="noopener noreferrer" target="_blank">
-<img alt="CLEN facial emotion recognition model visual" decoding="async" loading="lazy" src="images/projects/clen-cover.png"/>
-<span class="repo-card-number">03</span>
-<span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Computer Vision</span><time>2026</time></div>
-<h3>CLEN</h3>
-<p>Lightweight CNN-Transformer pipeline for real-time facial emotion recognition across eight classes.</p>
-<div class="tag-row"><span>YOLOv11</span><span>CNN-Transformer</span><span>FER</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/CLEN" rel="noopener noreferrer" target="_blank">
-                View repository <iconify-icon icon="lucide:github"></iconify-icon>
-</a>
-</div>
-</article>
-<article aria-label="InsuranceOps" class="repo-card spotlight-card" data-category="data" data-priority="12" data-project-id="insurance-ops" role="group" tabindex="0">
-<a aria-label="Open InsuranceOps project website" class="repo-card-media" href="https://lehoanggiavi.github.io/Insurance/" rel="noopener noreferrer" target="_blank">
-<img alt="InsuranceOps Power BI dashboard showing complaint volumes, resolution time and customer feedback" decoding="async" loading="lazy" src="images/projects/insurance-ops-cover.png"/>
-<span class="repo-card-number">12</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Data &amp; BI</span><time>Oct 2026</time></div>
-<h3>InsuranceOps</h3>
-<p>Across 13,846 complaints, resolution averaged 12.85 days versus a 7-day median, highlighting long-running cases. Recommended reviewing priority cases and CRO intake, and improving status logging: only 31.42% of complaints had recorded status history.</p>
-<div class="tag-row"><span>Python</span><span>Power BI</span><span>DAX</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/Insurance" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="GiaoNgon" class="repo-card spotlight-card" data-category="data" data-priority="13" data-project-id="giaongon" role="group" tabindex="0">
-<a aria-label="Open GiaoNgon repository" class="repo-card-media" href="https://github.com/lehoanggiavi/GiaoNgon" rel="noopener noreferrer" target="_blank">
-<img alt="GiaoNgon Power BI dashboard showing order volumes, cancellations and delivery performance" decoding="async" loading="lazy" src="images/projects/giaongon-cover.png"/>
-<span class="repo-card-number">13</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Data &amp; BI</span><time>Oct 2026</time></div>
-<h3>GiaoNgon</h3>
-<p>Analyzed 6,073 food-delivery orders; late delivery rose from 5.97% in March to 25.08% in August as volume grew 24.35%. Recommended reviewing evening operations and testing changes against delivery reliability and cancellations.</p>
-<div class="tag-row"><span>Python</span><span>Power BI</span><span>DAX</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/GiaoNgon" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="Nile Sales" class="repo-card spotlight-card" data-category="data" data-priority="14" data-project-id="nile-sales" role="group" tabindex="0">
-<a aria-label="Open Nile Sales repository" class="repo-card-media" href="https://github.com/lehoanggiavi/Nile_Sale" rel="noopener noreferrer" target="_blank">
-<img alt="Nile Sales Power BI overview showing monthly recorded value, growth and product contribution" decoding="async" loading="lazy" src="images/projects/nile-sales-cover.png"/>
-<span class="repo-card-number">14</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Data &amp; BI</span><time>Oct 2026</time></div>
-<h3>Nile Sales</h3>
-<p>Analyzed 9,705 sales-source rows with Python and Power BI; July's recorded value rose 22.72%, with two Makeup SKUs contributing 29.26% of the increase. Built a three-page dashboard and business report, documenting unresolved order/customer identifiers and metric limits.</p>
-<div class="tag-row"><span>Python</span><span>Power BI</span><span>DAX</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/Nile_Sale" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="DAGPT" class="repo-card spotlight-card" data-category="nlp" data-priority="3" data-project-id="dagpt" role="group" tabindex="0">
-<a aria-label="Open DAGPT repository" class="repo-card-media" href="https://github.com/lehoanggiavi/dagpt" rel="noopener noreferrer" target="_blank">
-<img alt="DAGPT natural-language data analysis visual" decoding="async" loading="lazy" src="images/projects/dagpt-cover.png"/>
-<span class="repo-card-number">04</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>NLP &amp; LLM</span><time>Aug–Sep 2025</time></div>
-<h3>DAGPT</h3>
-<p>Built a Streamlit LLM assistant that turns uploaded CSV files and plain-language questions into analysis and interactive charts.</p>
-<div class="tag-row"><span>LangChain</span><span>LLM</span><span>Streamlit</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/dagpt" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="CacaoShield" class="repo-card spotlight-card" data-category="cv" data-priority="5" data-project-id="cacao-shield" role="group" tabindex="0">
-<a aria-label="Open CacaoShield repository" class="repo-card-media" href="https://github.com/lehoanggiavi/cacao_shield" rel="noopener noreferrer" target="_blank">
-<img alt="CacaoShield cocoa disease detection visual" decoding="async" loading="lazy" src="images/projects/cacao-shield-cover.png"/>
-<span class="repo-card-number">05</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Computer Vision</span><time>2025</time></div>
-<h3>CacaoShield</h3>
-<p>Transfer-learning system for recognizing diseases on cocoa pods from images.</p>
-<div class="tag-row"><span>Transfer Learning</span><span>Classification</span><span>Agritech</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/cacao_shield" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="Fraud Detection" class="repo-card spotlight-card" data-category="ml" data-priority="2" data-project-id="fraud-detection" role="group" tabindex="0">
-<a aria-label="Open Fraud Detection repository" class="repo-card-media" href="https://github.com/lehoanggiavi/ccfd" rel="noopener noreferrer" target="_blank">
-<img alt="Fraud Detection financial risk analysis visual" decoding="async" loading="lazy" src="images/projects/fraud-detection-cover.png"/>
-<span class="repo-card-number">06</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Machine Learning</span><time>Oct–Nov 2025</time></div>
-<h3>Fraud Detection</h3>
-<p>Built a fraud-detection pipeline for imbalanced data using Bi-LSTM and SMOTE-ENN, reaching AUC 0.990 and Recall 0.953.</p>
-<div class="tag-row"><span>Bi-LSTM</span><span>SMOTE-ENN</span><span>Fintech</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/ccfd" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="Parking Slot" class="repo-card spotlight-card" data-category="cv" data-priority="7" data-project-id="parking-slot" role="group" tabindex="0">
-<a aria-label="Open Parking Slot repository" class="repo-card-media" href="https://github.com/lehoanggiavi/Parking_Car_Slot/tree/master" rel="noopener noreferrer" target="_blank">
-<img alt="Parking Slot computer vision availability visual" decoding="async" loading="lazy" src="images/projects/parking-slot-cover.png"/>
-<span class="repo-card-number">07</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Computer Vision</span><time>2024</time></div>
-<h3>Parking Slot</h3>
-<p>Camera-based system for identifying available parking spaces in real time.</p>
-<div class="tag-row"><span>OpenCV</span><span>CNN</span><span>Real-time</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/Parking_Car_Slot/tree/master" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="Heart Disease" class="repo-card spotlight-card" data-category="ml" data-priority="8" data-project-id="heart-disease" role="group" tabindex="0">
-<a aria-label="Open Heart Disease repository" class="repo-card-media" href="https://github.com/lehoanggiavi/heart_disease" rel="noopener noreferrer" target="_blank">
-<img alt="Heart Disease clinical risk classification visual" decoding="async" loading="lazy" src="images/projects/heart-disease-cover.png"/>
-<span class="repo-card-number">08</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Machine Learning</span><time>2024</time></div>
-<h3>Heart Disease</h3>
-<p>Classification workflow for analyzing patient indicators and predicting disease risk.</p>
-<div class="tag-row"><span>Scikit-learn</span><span>Pandas</span><span>Classification</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/heart_disease" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-<article aria-label="VNStock AI Analyst" class="repo-card spotlight-card" data-category="nlp" data-priority="9" data-project-id="vnstock-ai" role="group" tabindex="0">
-<a aria-label="Open VNStock AI Analyst repository" class="repo-card-media" href="https://github.com/lehoanggiavi/VNStock_AI" rel="noopener noreferrer" target="_blank">
-<img alt="VNStock AI Analyst financial RAG visual" decoding="async" loading="lazy" src="images/projects/vnstock-ai-cover.png"/>
-<span class="repo-card-number">09</span><span class="repo-open-icon"><iconify-icon icon="lucide:arrow-up-right"></iconify-icon></span>
-</a>
-<div class="repo-card-body">
-<div class="repo-meta"><span>Financial AI</span><time>2026</time></div>
-<h3>VNStock AI Analyst</h3>
-<p>FullRAG and agent-based system for VN30 stock analysis using financial data, news and reports.</p>
-<div class="tag-row"><span>LangGraph</span><span>Qdrant</span><span>RAG</span></div>
-<a class="repo-link" href="https://github.com/lehoanggiavi/VNStock_AI" rel="noopener noreferrer" target="_blank">View repository <iconify-icon icon="lucide:github"></iconify-icon></a>
-</div>
-</article>
-</div></div><button aria-label="Show next repositories" class="repo-carousel-button repo-carousel-next" id="repoNext" type="button"><iconify-icon icon="lucide:arrow-right"></iconify-icon></button></div>
-</div>
-</section>
 <!-- RESEARCH -->
 <section class="section section-black" id="research">
 <div class="container">
@@ -570,8 +418,8 @@ Data Science graduate with practical internship experience in machine learning, 
               evaluate models carefully and communicate technical findings clearly.
             </p>
 </div>
-<figure class="research-photo reveal reveal-right" data-tilt="">
-<img alt="Le Hoang Gia Vi in an academic environment" onerror="this.src='images/placeholder-academic.svg'" src="images/Vi_NCKH_2_1.jpg"/>
+<figure class="research-photo reveal reveal-right">
+<img loading="lazy" decoding="async" alt="Le Hoang Gia Vi in an academic environment" src="images/editorial/Vi_NCKH_2_1.webp"/>
 <figcaption>
 <span>ACADEMIC WORK</span>
 <strong>Test. Analyze. Explain.</strong>
@@ -641,13 +489,150 @@ Data Science graduate with practical internship experience in machine learning, 
 </div>
 </div>
 </section>
+<!-- ABOUT -->
+<section class="section section-dark" id="about">
+<div class="container split-section">
+<div class="media-column reveal reveal-left">
+<div class="media-frame">
+<img loading="lazy" decoding="async" alt="Le Hoang Gia Vi academic portrait" src="images/editorial/Vi.webp"/>
+<div class="media-overlay"></div>
+<div class="media-label">
+<small>ABOUT ME</small>
+<strong>Research mindset. Practical delivery.</strong>
+</div>
+</div>
+</div>
+<div class="content-column reveal reveal-right">
+<span class="section-kicker">ABOUT</span>
+<h2 id="role-about-heading">From AI experiments to <em>useful systems.</em></h2>
+<p id="role-about-first">
+            I am a <strong>Data Science</strong> graduate with hands-on experience
+            in computer vision, machine learning, LLM-based applications and cloud AI deployment.
+            My work covers model training, evaluation, real-time inference, retrieval systems
+            and end-to-end AI pipelines.
+          </p>
+<p id="role-about-second">
+            I care about AI systems that are accurate in tests and also simple to reproduce,
+            efficient to run and useful in real applications.
+          </p>
+<div class="about-points" id="role-about-points">
+<div>
+<iconify-icon icon="lucide:chart-no-axes-combined"></iconify-icon>
+<span>
+<strong>Machine learning &amp; AI engineering</strong>
+                Modeling, evaluation and delivery for reliable AI systems.
+              </span>
+</div>
+<div>
+<iconify-icon icon="lucide:brain-circuit"></iconify-icon>
+<span>
+<strong>Computer vision &amp; retrieval</strong>
+                YOLO, deep learning, RAG and LLM-based data applications.
+              </span>
+</div>
+<div>
+<iconify-icon icon="lucide:lightbulb"></iconify-icon>
+<span>
+<strong>Cloud &amp; data delivery</strong>
+                AWS services, data pipelines and AI workflows ready for real use.
+              </span>
+</div>
+</div>
+<div class="stats-row">
+<div>
+<strong data-count="3.38" data-decimals="2">3.38</strong>
+<span>GPA / 4.0</span>
+</div>
+<div>
+<strong data-count="2">2</strong>
+<span>AI &amp; Cloud Internships</span>
+</div>
+<div>
+<strong data-count="5">5</strong>
+<span>Accepted Papers</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- EXPERTISE -->
+<section class="section section-black" id="expertise">
+<div class="container">
+<div class="section-heading reveal reveal-up">
+<span class="section-kicker" id="role-expertise-kicker">CORE EXPERTISE</span>
+<h2 id="role-expertise-heading">Skills for building <em>practical AI systems.</em></h2>
+<p id="role-expertise-description">
+            I focus on model development, computer vision, retrieval-based applications
+            and clean engineering work that turns experiments into usable systems.
+          </p>
+</div>
+<div class="expertise-top">
+<figure class="expertise-photo reveal reveal-left">
+<img loading="lazy" decoding="async" alt="Le Hoang Gia Vi working on an AI project" src="images/editorial/Vi_mini_1_1.webp"/>
+<figcaption>
+<span>BUILDING MODE</span>
+<strong>From raw data to useful products.</strong>
+</figcaption>
+</figure>
+<div class="expertise-list">
+<article class="expertise-card spotlight-card reveal reveal-right">
+<div class="expertise-index">01</div>
+<div class="expertise-icon">
+<iconify-icon icon="lucide:database-zap"></iconify-icon>
+</div>
+<div>
+<h3>Machine Learning &amp; Deep Learning</h3>
+<p>
+                  Train, evaluate and improve ML and deep learning models for classification,
+                  forecasting and imbalanced data.
+                </p>
+<div class="tag-row">
+<span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>XGBoost</span>
+</div>
+</div>
+</article>
+<article class="expertise-card spotlight-card reveal reveal-right">
+<div class="expertise-index">02</div>
+<div class="expertise-icon">
+<iconify-icon icon="lucide:brain"></iconify-icon>
+</div>
+<div>
+<h3>Computer Vision</h3>
+<p>
+                  Build image and real-time vision pipelines for detection, recognition,
+                  preprocessing and faster inference.
+                </p>
+<div class="tag-row">
+<span>YOLO</span><span>YOLOX</span><span>OpenCV</span><span>CNN-Transformer</span>
+</div>
+</div>
+</article>
+<article class="expertise-card spotlight-card reveal reveal-right">
+<div class="expertise-index">03</div>
+<div class="expertise-icon">
+<iconify-icon icon="lucide:bot"></iconify-icon>
+</div>
+<div>
+<h3>LLM &amp; AI Applications</h3>
+<p>
+                  Build retrieval-based AI apps that connect data pipelines, embeddings,
+                  LLMs and easy-to-use interfaces.
+                </p>
+<div class="tag-row">
+<span>RAG</span><span>LangChain</span><span>FAISS / Chroma</span><span>Streamlit</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
 <!-- CONTACT -->
 <section class="section contact-section" id="contact">
-<div aria-hidden="true" class="contact-aurora"></div>
 <div class="container contact-layout">
 <div class="contact-profile reveal reveal-left">
-<figure class="contact-avatar" data-tilt="">
-<img alt="Le Hoang Gia Vi" onerror="this.src='images/placeholder-portrait.svg'" src="images/Vi_mini_1_1.jpg"/>
+<figure class="contact-avatar">
+<img loading="lazy" decoding="async" alt="Le Hoang Gia Vi" src="images/editorial/Vi_mini_1_1.webp"/>
 </figure>
 <div>
 <span class="section-kicker">CONTACT</span>
