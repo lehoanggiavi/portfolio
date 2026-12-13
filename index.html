@@ -13,6 +13,7 @@
 <script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
 <link href="images/editorial/mark.svg" rel="icon" type="image/svg+xml"/>
 <link href="style.css" rel="stylesheet"/>
+<link href="motion.css?v=2" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -96,8 +97,16 @@ Data Science graduate building real-time computer vision and LLM/RAG application
 </div>
 <div class="hero-portrait-wrap reveal reveal-scale delay-2">
 <div aria-hidden="true" class="portrait-grid"></div>
+<svg class="hero-signal" viewBox="0 0 480 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <path class="signal-field" d="M-18 321L100 203 171 246 258 95 360 149 498 21M-18 364L62 286 146 315 252 192 354 229 495 99M-18 405L106 354 194 395 281 296 395 313 498 240"/>
+  <path class="signal-trace" pathLength="100" d="M-18 321L100 203 171 246 258 95 360 149 498 21"/>
+  <path class="signal-trace signal-trace-alt" pathLength="100" d="M-18 405L106 354 194 395 281 296 395 313 498 240"/>
+  <g class="signal-nodes"><circle cx="100" cy="203" r="4"/><circle cx="62" cy="286" r="3"/><circle cx="360" cy="149" r="4"/><circle cx="395" cy="313" r="4"/><circle cx="106" cy="354" r="3"/></g>
+</svg>
+<div aria-hidden="true" class="portrait-scan"></div>
 <div aria-hidden="true" class="portrait-cross cross-tl">+</div>
 <div aria-hidden="true" class="portrait-cross cross-br">+</div>
+<button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="true" hidden><span class="motion-symbol" aria-hidden="true"></span><span class="motion-label">Motion</span></button>
 <figure class="section-image hero-portrait">
 <img alt="Le Hoang Gia Vi professional portrait" fetchpriority="high" decoding="async" src="images/editorial/Vi_mini_3_1.webp"/>
 <figcaption>
@@ -707,5 +716,6 @@ Data Science graduate building real-time computer vision and LLM/RAG application
 </footer>
 <script src="role-profiles.js"></script>
 <script src="script.js"></script>
+<script src="motion.js?v=2"></script>
 </body>
 </html>

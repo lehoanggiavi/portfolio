@@ -1,0 +1,61 @@
+/* Motion layer: signal, response, and depth. Everything is optional. */
+.hero-portrait-wrap {
+  --mx:0px; --my:0px; --gx:55%; --gy:40%;
+  background:radial-gradient(circle at var(--gx) var(--gy), #677cff 0%, #3047dc 45%, #1d2f9c 100%);
+}
+.hero-portrait {
+  translate:var(--mx) var(--my);
+  transition:translate .3s cubic-bezier(.2,.75,.2,1);
+}
+.hero-portrait-wrap .portrait-grid {
+  translate:calc(var(--mx) * -.65) calc(var(--my) * -.65);
+  transition:translate .35s cubic-bezier(.2,.75,.2,1);
+}
+.hero-signal {position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;overflow:hidden}
+.signal-field,.signal-trace {fill:none;vector-effect:non-scaling-stroke;stroke-width:1}
+.signal-field {stroke:#b8c6fd;opacity:.47}
+.signal-trace {stroke:#e8ff93;stroke-width:2;stroke-dasharray:13 87;stroke-dashoffset:17;opacity:.92}
+.signal-trace-alt {stroke:#90e7ff;stroke-dashoffset:-35}
+.signal-nodes {fill:#e9ff9c;stroke:#273eaf;stroke-width:1}
+.portrait-scan {position:absolute;pointer-events:none;z-index:2;inset:0;opacity:0}
+.portrait-scan::after {content:"";position:absolute;inset:0 0 auto;height:24%;background:linear-gradient(0deg,transparent,#a2d9ff36 91%,#d7e6ffaa 94%,transparent);mix-blend-mode:screen}
+.floating-chip {z-index:3}
+.motion-toggle {
+  position:absolute;z-index:5;top:.65rem;right:.65rem;display:flex;align-items:center;gap:.4rem;
+  border:1px solid #dbe4ff96;border-radius:7px;background:#0e1635df;color:white;
+  padding:.35rem .58rem;min-height:35px;font-size:.76rem;font-weight:800;
+}
+.motion-toggle:hover {background:#11183b;border-color:white}
+.motion-toggle:focus-visible {outline-color:#fff}
+.motion-symbol {width:.64rem;height:.64rem;display:inline-block;position:relative}
+.motion-toggle[aria-pressed="true"] .motion-symbol {border-inline:2px solid var(--lime)}
+.motion-toggle[aria-pressed="false"] .motion-symbol {clip-path:polygon(0 0,100% 50%,0 100%);background:var(--lime)}
+.motion-enabled .signal-trace {animation:signal-flow 5.2s linear infinite}
+.motion-enabled .signal-trace-alt {animation-duration:6.4s;animation-direction:reverse}
+.motion-enabled .signal-nodes {animation:signal-pulse 3.6s ease-in-out infinite alternate}
+.motion-enabled .portrait-scan {animation:portrait-scan 5.8s cubic-bezier(.36,0,.65,1) infinite}
+.motion-enabled .chip-one {animation:chip-bob 4.2s ease-in-out infinite alternate}
+.motion-enabled .chip-two {animation:chip-bob 4.9s ease-in-out -1.7s infinite alternate-reverse}
+.motion-enabled.motion-idle .hero-portrait-wrap :is(.signal-trace,.signal-nodes,.portrait-scan,.floating-chip) {animation-play-state:paused}
+.motion-enabled .button,.motion-enabled .role-switcher-options button,.motion-enabled .project-filters button {transition:transform .23s cubic-bezier(.22,.85,.3,1),background .2s,color .2s,border-color .2s,box-shadow .23s}
+.motion-enabled .button:active,.motion-enabled .role-switcher-options button:active,.motion-enabled .project-filters button:active {transform:scale(.96)}
+.motion-enabled .button-primary:hover {box-shadow:0 6px 23px #d9fc7546}
+.motion-enabled .repo-card {transition:box-shadow .32s cubic-bezier(.22,.8,.3,1),border-color .25s,background .25s}
+.motion-enabled .repo-card-media img {transition:transform .62s cubic-bezier(.22,.8,.3,1),filter .45s}
+.motion-enabled .repo-open-icon {transition:transform .3s cubic-bezier(.2,.85,.3,1),color .25s,background .25s}
+.motion-enabled .repo-card:is(:hover,:focus-within) .repo-card-media img {transform:scale(1.1)}
+.motion-enabled .repo-card:is(:hover,:focus-within) {background:#f5f7ff;border-color:#6079e7;box-shadow:inset 0 0 0 1px #6079e740}
+.motion-enabled .repo-card:is(:hover,:focus-within) .repo-open-icon {transform:translate(-4px,-4px) rotate(-8deg);background:var(--blue);color:white}
+@keyframes signal-flow {to {stroke-dashoffset:-83}}
+@keyframes signal-pulse {from {opacity:.45} to {opacity:1}}
+@keyframes chip-bob {from {translate:0 -4px} to {translate:0 7px}}
+@keyframes portrait-scan {
+  0% {opacity:0;transform:translateY(-25%)}
+  11% {opacity:.75}
+  42% {opacity:.68}
+  60%,100% {opacity:0;transform:translateY(106%)}
+}
+@media (prefers-reduced-motion:reduce) {
+  .motion-toggle {display:none}
+  .hero-portrait-wrap :is(.signal-trace,.signal-nodes,.portrait-scan,.floating-chip) {animation:none!important}
+}
